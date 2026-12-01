@@ -7,10 +7,18 @@
  "losses": 0,
  "win_rate": 0,
  "max_drawdown": 0.0,
- "sessions": 21,
+ "sessions": 22,
  "curve": [],
  "months": {},
  "days": [
+  {
+   "date": "2026-12-01",
+   "mode": "paper",
+   "result": "not connected",
+   "net": "0.0",
+   "balance": "25000.0",
+   "note": "Angel login: HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/auth/angelbroking/user/v1/loginByPassword (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7e9f4d35e5d0>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))"
+  },
   {
    "date": "2026-11-30",
    "mode": "paper",
@@ -182,11 +190,11 @@
  ],
  "trade_rows": [],
  "last_decisions_day": "",
- "generated": "2026-11-30 09:09 IST",
+ "generated": "2026-12-01 09:09 IST",
  "status": {
   "ok": false,
-  "day": "2026-11-30",
-  "message": "2026-11-30: not connected (Angel login): HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/auth/angelbroking/user/v1/loginByPassword (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7a062c7624e0>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))",
-  "updated": "2026-11-30 09:09:03"
+  "day": "2026-12-01",
+  "message": "2026-12-01: not connected (Angel login): HTTPSConnectionPool(host='apiconnect.angelone.in', port=443): Max retries exceeded with url: /rest/auth/angelbroking/user/v1/loginByPassword (Caused by ConnectTimeoutError(<HTTPSConnection(host='apiconnect.angelone.in', port=443) at 0x7e9f4d35e5d0>, 'Connection to apiconnect.angelone.in timed out. (connect timeout=7)'))",
+  "updated": "2026-12-01 09:09:02"
  }
 }
